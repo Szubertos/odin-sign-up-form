@@ -1,0 +1,9 @@
+body {
+    display: flex;
+    flex-direction: row;
+}
+
+#rightpanel {
+    width: 800px;
+    background-color: red;
+}
