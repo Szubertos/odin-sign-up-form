@@ -9,30 +9,33 @@
 <body>
     <div id="leftpanel">
         <div id="logobackground">
-            <img>
-            <label>ODIN</label>
+            <img src="odin-lined.png" id="logo">
+            <label id="odin">ODIN</label>
         </div>
     </div>
     <div id="rightpanel">
+        <div style="height: 100px;"></div>
         <p>This is not a real online service! You know you need something like this in your life to help you realize your deeepest dreams. Sign up now to get started.</p>
-        <p>You know you want to.</p>
-        <p>Let's do this!</p>
+        <p style="margin-bottom: 50px;">You <i>know</i> you want to.</p>
+
+        <div id="whitebackground">
+        <p style="padding-top: 10px;">Let's do this!</p>
 
         <form action="boosty.to/newbalancemod" method="post" id="fullform">
             <div class="formrow">
                 <div class="formcell">
                     <label for="first_name">FIRST NAME</label>
-                    <input type="text" id="first_name">
+                    <input type="text" id="first_name" placeholder="" required>
                 </div>
                 <div class="formcell">
                     <label for="last_name">LAST NAME</label>
-                    <input type="text" id="last_name">
+                    <input type="text" id="last_name" placeholder="" required>
                 </div>
             </div>
             <div class="formrow">
                 <div class="formcell">
                     <label for="email">EMAIL</label>
-                    <input type="email" id="first_name">
+                    <input type="email" id="email" placeholder="" required>
                 </div>
                 <div class="formcell">
                     <label for="phone">PHONE NUMBER</label>
@@ -42,14 +45,15 @@
             <div class="formrow">
                 <div class="formcell">
                     <label for="password">PASSWORD</label>
-                    <input type="password" id="password">
+                    <input type="password" id="password" placeholder="" required>
                 </div>
                 <div class="formcell">
                     <label for="confirmpassword">CONFIRM PASSWORD</label>
-                    <input type="password" id="confirmpassword">
+                    <input type="password" id="confirmpassword" placeholder="" required>
                 </div>
             </div>
-            <button type="submit" id="subbtn">CREATE ACCOUNT</button>
+            </div>
+            <button type="submit" id="subbtn">Create Account</button>
             <p>Already have an account? <a href="boosty.to/newbalancemod/donate">Log in</a></p>
         </form>
     </div>

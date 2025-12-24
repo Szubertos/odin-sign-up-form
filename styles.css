@@ -1,9 +1,127 @@
+@font-face {
+    font-family: 'NORSE';
+    src: url('norse-2.ttf');
+}
+
+html {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+    height: 100%;
+}
 body {
     display: flex;
+    margin: 0px;
+    padding: 0px;
     flex-direction: row;
+    height: 100%;
+    min-height: 100%;
 }
 
 #rightpanel {
     width: 800px;
-    background-color: red;
+    background-color: #fcfcfc;
+    height: 100%;
+}
+
+#leftpanel {
+    width: 100%;
+    background-image: url("anna-roberts-g8OQxw5ZwyY-unsplash.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    flex: 1;
+}
+
+#fullform {
+    display: flex;
+    flex-direction: column;
+}
+
+.formrow {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+}
+
+.formcell {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    margin-left: 30px;
+}
+
+#subbtn {
+    margin-left: 30px;
+    width: 200px;
+    height: 40px;
+    margin: 20px;
+    border-radius: 7px;
+    border: 0px;
+    background-color: #596d48;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+p {
+    margin-left: 30px;
+    margin-right: 100px;
+    font-weight: 550;
+    font-size: 20px;
+}
+
+label {
+    font-size: 10px;
+    color: rgb(63, 63, 63);
+}
+
+#whitebackground {
+    background-color: white;
+    box-shadow: 0 6px 6px -2px rgb(199, 199, 199);
+}
+
+#logobackground {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.507);
+    height: 120px;
+    text-align: center;
+    margin-top: 160px;
+}
+
+#logo {
+    background-image: url(odin-lined.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 105px;
+    width: 82px;
+    border: 0px;
+}
+
+#odin {
+    margin-left: 10px;
+    font-size: 100px;
+    color: white;
+    font-family: 'NORSE';
+}
+
+input {
+    height: 22px;
+    border-radius: 5px;
+    border: 1px solid grey;
+}
+
+input:invalid {
+    box-shadow: 0 0 2px 1px red;
+}
+
+input:focus {
+    box-shadow: 0 0 2px 1px blue;
+}
+
+a {
+    color: #596d48;
+    text-decoration: none;
 }
